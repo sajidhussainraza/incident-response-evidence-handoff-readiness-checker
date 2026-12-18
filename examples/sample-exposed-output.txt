@@ -1,0 +1,50 @@
+Incident Response Evidence Handoff Readiness Checker
+====================================================
+Organization: Example Organization
+Score: 48.5/100  Grade: D  Verdict: UNGUARDED
+Items assessed: 3  Findings: 12
+
+Item scores:
+  - handoff-process-1: 46.0/100 (critical)
+  - handoff-process-2: 54.0/100 (high)
+  - handoff-process-3: 46.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] handoff-process-1: No chain-of-custody forms
+  Undocumented custody makes evidence contestable.
+  Fix: Use signed custody forms for every transfer.
+[CRITICAL] handoff-process-2: Hashes not verified on transfer
+  Corruption or tampering goes unnoticed without hashes.
+  Fix: Hash before sending and verify on receipt.
+[CRITICAL] handoff-process-3: No chain-of-custody forms
+  Undocumented custody makes evidence contestable.
+  Fix: Use signed custody forms for every transfer.
+[HIGH] handoff-process-1: Evidence inventory incomplete
+  Missing items are discovered by the other side.
+  Fix: Maintain a complete, numbered evidence inventory.
+[HIGH] handoff-process-1: Transfer channel not secure
+  Evidence in plain email leaks victim data twice.
+  Fix: Transfer via encrypted, access-controlled channels.
+[HIGH] handoff-process-2: No recipient acknowledgement
+  Sent is not received; gaps surface in court.
+  Fix: Require written acknowledgement with hash list.
+[HIGH] handoff-process-3: Evidence inventory incomplete
+  Missing items are discovered by the other side.
+  Fix: Maintain a complete, numbered evidence inventory.
+[HIGH] handoff-process-3: Transfer channel not secure
+  Evidence in plain email leaks victim data twice.
+  Fix: Transfer via encrypted, access-controlled channels.
+[MEDIUM] handoff-process-1: Privilege review not done
+  Handoffs can waive legal privilege by accident.
+  Fix: Review for privilege before external handoff.
+[MEDIUM] handoff-process-2: Retention schedule undefined
+  Early deletion and endless keeping both create risk.
+  Fix: Define retention and destruction schedules.
+[MEDIUM] handoff-process-3: Privilege review not done
+  Handoffs can waive legal privilege by accident.
+  Fix: Review for privilege before external handoff.
+[LOW] handoff-process-2: Handoff never drilled
+  First real handoff should not be the first attempt.
+  Fix: Drill evidence handoff twice a year.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.

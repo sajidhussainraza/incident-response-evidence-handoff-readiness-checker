@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "handoff_processes": [
+    {
+      "id": "handoff-process-1",
+      "criticality": "critical",
+      "chain_of_custody_forms": true,
+      "hashes_verified_on_transfer": true,
+      "secure_transfer_channel": true,
+      "recipient_acknowledgement": true,
+      "evidence_inventory_complete": true,
+      "retention_schedule_defined": true,
+      "privilege_review_done": true,
+      "handoff_drilled": true
+    },
+    {
+      "id": "handoff-process-2",
+      "criticality": "high",
+      "chain_of_custody_forms": true,
+      "hashes_verified_on_transfer": true,
+      "secure_transfer_channel": true,
+      "recipient_acknowledgement": true,
+      "evidence_inventory_complete": true,
+      "retention_schedule_defined": true,
+      "privilege_review_done": true,
+      "handoff_drilled": true
+    },
+    {
+      "id": "handoff-process-3",
+      "criticality": "medium",
+      "chain_of_custody_forms": true,
+      "hashes_verified_on_transfer": true,
+      "secure_transfer_channel": true,
+      "recipient_acknowledgement": true,
+      "evidence_inventory_complete": true,
+      "retention_schedule_defined": true,
+      "privilege_review_done": true,
+      "handoff_drilled": true
+    }
+  ]
+}

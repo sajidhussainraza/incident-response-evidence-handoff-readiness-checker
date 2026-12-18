@@ -1,0 +1,13 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,handoff-process-1,chain_of_custody_forms,No chain-of-custody forms,Undocumented custody makes evidence contestable.,Use signed custody forms for every transfer.,48.5,D,UNGUARDED
+critical,handoff-process-2,hashes_verified_on_transfer,Hashes not verified on transfer,Corruption or tampering goes unnoticed without hashes.,Hash before sending and verify on receipt.,48.5,D,UNGUARDED
+critical,handoff-process-3,chain_of_custody_forms,No chain-of-custody forms,Undocumented custody makes evidence contestable.,Use signed custody forms for every transfer.,48.5,D,UNGUARDED
+high,handoff-process-1,evidence_inventory_complete,Evidence inventory incomplete,Missing items are discovered by the other side.,"Maintain a complete, numbered evidence inventory.",48.5,D,UNGUARDED
+high,handoff-process-1,secure_transfer_channel,Transfer channel not secure,Evidence in plain email leaks victim data twice.,"Transfer via encrypted, access-controlled channels.",48.5,D,UNGUARDED
+high,handoff-process-2,recipient_acknowledgement,No recipient acknowledgement,Sent is not received; gaps surface in court.,Require written acknowledgement with hash list.,48.5,D,UNGUARDED
+high,handoff-process-3,evidence_inventory_complete,Evidence inventory incomplete,Missing items are discovered by the other side.,"Maintain a complete, numbered evidence inventory.",48.5,D,UNGUARDED
+high,handoff-process-3,secure_transfer_channel,Transfer channel not secure,Evidence in plain email leaks victim data twice.,"Transfer via encrypted, access-controlled channels.",48.5,D,UNGUARDED
+medium,handoff-process-1,privilege_review_done,Privilege review not done,Handoffs can waive legal privilege by accident.,Review for privilege before external handoff.,48.5,D,UNGUARDED
+medium,handoff-process-2,retention_schedule_defined,Retention schedule undefined,Early deletion and endless keeping both create risk.,Define retention and destruction schedules.,48.5,D,UNGUARDED
+medium,handoff-process-3,privilege_review_done,Privilege review not done,Handoffs can waive legal privilege by accident.,Review for privilege before external handoff.,48.5,D,UNGUARDED
+low,handoff-process-2,handoff_drilled,Handoff never drilled,First real handoff should not be the first attempt.,Drill evidence handoff twice a year.,48.5,D,UNGUARDED

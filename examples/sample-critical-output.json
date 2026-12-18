@@ -1,0 +1,221 @@
+{
+  "tool": "incident-response-evidence-handoff-readiness-checker",
+  "version": "1.0.0",
+  "title": "Incident Response Evidence Handoff Readiness Checker",
+  "organization": "Example Organization",
+  "score": 0.0,
+  "grade": "F",
+  "verdict": "CRITICAL",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "handoff-process-1",
+      "score": 0.0,
+      "label": "critical"
+    },
+    {
+      "id": "handoff-process-2",
+      "score": 0.0,
+      "label": "high"
+    },
+    {
+      "id": "handoff-process-3",
+      "score": 0.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "handoff-process-1",
+      "id": "chain_of_custody_forms",
+      "title": "No chain-of-custody forms",
+      "detail": "Undocumented custody makes evidence contestable.",
+      "fix": "Use signed custody forms for every transfer."
+    },
+    {
+      "severity": "critical",
+      "subject": "handoff-process-1",
+      "id": "hashes_verified_on_transfer",
+      "title": "Hashes not verified on transfer",
+      "detail": "Corruption or tampering goes unnoticed without hashes.",
+      "fix": "Hash before sending and verify on receipt."
+    },
+    {
+      "severity": "critical",
+      "subject": "handoff-process-2",
+      "id": "chain_of_custody_forms",
+      "title": "No chain-of-custody forms",
+      "detail": "Undocumented custody makes evidence contestable.",
+      "fix": "Use signed custody forms for every transfer."
+    },
+    {
+      "severity": "critical",
+      "subject": "handoff-process-2",
+      "id": "hashes_verified_on_transfer",
+      "title": "Hashes not verified on transfer",
+      "detail": "Corruption or tampering goes unnoticed without hashes.",
+      "fix": "Hash before sending and verify on receipt."
+    },
+    {
+      "severity": "critical",
+      "subject": "handoff-process-3",
+      "id": "chain_of_custody_forms",
+      "title": "No chain-of-custody forms",
+      "detail": "Undocumented custody makes evidence contestable.",
+      "fix": "Use signed custody forms for every transfer."
+    },
+    {
+      "severity": "critical",
+      "subject": "handoff-process-3",
+      "id": "hashes_verified_on_transfer",
+      "title": "Hashes not verified on transfer",
+      "detail": "Corruption or tampering goes unnoticed without hashes.",
+      "fix": "Hash before sending and verify on receipt."
+    },
+    {
+      "severity": "high",
+      "subject": "handoff-process-1",
+      "id": "evidence_inventory_complete",
+      "title": "Evidence inventory incomplete",
+      "detail": "Missing items are discovered by the other side.",
+      "fix": "Maintain a complete, numbered evidence inventory."
+    },
+    {
+      "severity": "high",
+      "subject": "handoff-process-1",
+      "id": "recipient_acknowledgement",
+      "title": "No recipient acknowledgement",
+      "detail": "Sent is not received; gaps surface in court.",
+      "fix": "Require written acknowledgement with hash list."
+    },
+    {
+      "severity": "high",
+      "subject": "handoff-process-1",
+      "id": "secure_transfer_channel",
+      "title": "Transfer channel not secure",
+      "detail": "Evidence in plain email leaks victim data twice.",
+      "fix": "Transfer via encrypted, access-controlled channels."
+    },
+    {
+      "severity": "high",
+      "subject": "handoff-process-2",
+      "id": "evidence_inventory_complete",
+      "title": "Evidence inventory incomplete",
+      "detail": "Missing items are discovered by the other side.",
+      "fix": "Maintain a complete, numbered evidence inventory."
+    },
+    {
+      "severity": "high",
+      "subject": "handoff-process-2",
+      "id": "recipient_acknowledgement",
+      "title": "No recipient acknowledgement",
+      "detail": "Sent is not received; gaps surface in court.",
+      "fix": "Require written acknowledgement with hash list."
+    },
+    {
+      "severity": "high",
+      "subject": "handoff-process-2",
+      "id": "secure_transfer_channel",
+      "title": "Transfer channel not secure",
+      "detail": "Evidence in plain email leaks victim data twice.",
+      "fix": "Transfer via encrypted, access-controlled channels."
+    },
+    {
+      "severity": "high",
+      "subject": "handoff-process-3",
+      "id": "evidence_inventory_complete",
+      "title": "Evidence inventory incomplete",
+      "detail": "Missing items are discovered by the other side.",
+      "fix": "Maintain a complete, numbered evidence inventory."
+    },
+    {
+      "severity": "high",
+      "subject": "handoff-process-3",
+      "id": "recipient_acknowledgement",
+      "title": "No recipient acknowledgement",
+      "detail": "Sent is not received; gaps surface in court.",
+      "fix": "Require written acknowledgement with hash list."
+    },
+    {
+      "severity": "high",
+      "subject": "handoff-process-3",
+      "id": "secure_transfer_channel",
+      "title": "Transfer channel not secure",
+      "detail": "Evidence in plain email leaks victim data twice.",
+      "fix": "Transfer via encrypted, access-controlled channels."
+    },
+    {
+      "severity": "medium",
+      "subject": "handoff-process-1",
+      "id": "privilege_review_done",
+      "title": "Privilege review not done",
+      "detail": "Handoffs can waive legal privilege by accident.",
+      "fix": "Review for privilege before external handoff."
+    },
+    {
+      "severity": "medium",
+      "subject": "handoff-process-1",
+      "id": "retention_schedule_defined",
+      "title": "Retention schedule undefined",
+      "detail": "Early deletion and endless keeping both create risk.",
+      "fix": "Define retention and destruction schedules."
+    },
+    {
+      "severity": "medium",
+      "subject": "handoff-process-2",
+      "id": "privilege_review_done",
+      "title": "Privilege review not done",
+      "detail": "Handoffs can waive legal privilege by accident.",
+      "fix": "Review for privilege before external handoff."
+    },
+    {
+      "severity": "medium",
+      "subject": "handoff-process-2",
+      "id": "retention_schedule_defined",
+      "title": "Retention schedule undefined",
+      "detail": "Early deletion and endless keeping both create risk.",
+      "fix": "Define retention and destruction schedules."
+    },
+    {
+      "severity": "medium",
+      "subject": "handoff-process-3",
+      "id": "privilege_review_done",
+      "title": "Privilege review not done",
+      "detail": "Handoffs can waive legal privilege by accident.",
+      "fix": "Review for privilege before external handoff."
+    },
+    {
+      "severity": "medium",
+      "subject": "handoff-process-3",
+      "id": "retention_schedule_defined",
+      "title": "Retention schedule undefined",
+      "detail": "Early deletion and endless keeping both create risk.",
+      "fix": "Define retention and destruction schedules."
+    },
+    {
+      "severity": "low",
+      "subject": "handoff-process-1",
+      "id": "handoff_drilled",
+      "title": "Handoff never drilled",
+      "detail": "First real handoff should not be the first attempt.",
+      "fix": "Drill evidence handoff twice a year."
+    },
+    {
+      "severity": "low",
+      "subject": "handoff-process-2",
+      "id": "handoff_drilled",
+      "title": "Handoff never drilled",
+      "detail": "First real handoff should not be the first attempt.",
+      "fix": "Drill evidence handoff twice a year."
+    },
+    {
+      "severity": "low",
+      "subject": "handoff-process-3",
+      "id": "handoff_drilled",
+      "title": "Handoff never drilled",
+      "detail": "First real handoff should not be the first attempt.",
+      "fix": "Drill evidence handoff twice a year."
+    }
+  ]
+}
